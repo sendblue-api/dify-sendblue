@@ -1,6 +1,6 @@
 # Sendblue for Dify
 
-Official Sendblue tool plugin. Send one-to-one text messages, read message history, check delivery, and list sending lines.
+Official Sendblue tool plugin for **iMessage, RCS, and SMS text messaging**. Send one-to-one text messages, read message history, check delivery, and list sending lines.
 
 ## Requirements
 
