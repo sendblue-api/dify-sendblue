@@ -4,7 +4,7 @@ identity:
   label:
     en_US: Sendblue
   description:
-    en_US: Send messages and read replies, delivery status, and sending lines.
+    en_US: Send iMessage, RCS, and SMS text messages and read replies, delivery status, and sending lines.
   icon: icon.png
   tags:
   - productivity
